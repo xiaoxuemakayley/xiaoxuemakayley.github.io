@@ -19,6 +19,8 @@ date: 2026-01-01 00:00:00 +0800
 * ACM Transactions on Software Engineering and Methodology
 * IEEE Transactions on Software Engineering
 * IEEE Transactions on Industrial Informatics
+* Information and Software Technology
+* Journal of Systems and Software
 * Frontiers in Artificial Intelligence
 * Frontiers in Education
 * PeerJ
